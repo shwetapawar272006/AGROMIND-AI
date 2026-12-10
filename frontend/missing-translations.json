@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-12-09T18:04:17.840Z",
+  "source": "Static JSX text, user-facing attributes, and literal feedback messages in frontend/src",
+  "scanned_phrase_count": 399,
+  "languages": [
+    "hi",
+    "kn",
+    "mr"
+  ],
+  "counts": {
+    "hi": 0,
+    "kn": 0,
+    "mr": 0
+  },
+  "missing": {
+    "hi": [],
+    "kn": [],
+    "mr": []
+  }
+}

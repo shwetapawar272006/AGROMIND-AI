@@ -1,0 +1,2 @@
+Source: Kaggle Fertilizer Prediction Dataset (mirror: Suryam-2023/Crop-and-Fertilizer-Recommendation-System)
+License: CC0 / Open Educational Dataset.

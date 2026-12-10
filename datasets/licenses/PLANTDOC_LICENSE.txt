@@ -1,0 +1,3 @@
+PlantDoc Dataset (Singh et al., CODS-COMAD 2020)
+Source: https://github.com/pratikkayal/PlantDoc-Dataset
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).

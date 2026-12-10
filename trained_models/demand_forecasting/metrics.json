@@ -1,0 +1,25 @@
+{
+  "best_model": "NumpyDecisionTreeClassifier",
+  "test_samples": 200535,
+  "accuracy": 0.6483,
+  "precision_macro": 0.5631,
+  "recall_macro": 0.5216,
+  "f1_macro": 0.5343,
+  "confusion_matrix": [
+    [
+      19726,
+      22127,
+      5143
+    ],
+    [
+      9933,
+      99607,
+      8911
+    ],
+    [
+      6623,
+      17788,
+      10677
+    ]
+  ]
+}

@@ -1,0 +1,3 @@
+AGMARKNET Agricultural Marketing Information Network (Historical Mirror: iancovert/Agmarknet)
+Source: https://github.com/iancovert/Agmarknet & https://agmarknet.gov.in/
+License: Government Open Data License - India (GODL-India) / Open Research Mirror.

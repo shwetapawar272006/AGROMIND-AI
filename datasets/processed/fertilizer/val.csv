@@ -1,0 +1,14 @@
+temperature,humidity,moisture,soil_type,crop_type,nitrogen,potassium,phosphorus,fertilizer_name
+25.0,50.0,40.0,Clayey,Pulses,6.0,19.0,16.0,10-26-26
+34.0,65.0,62.0,Black,Cotton,7.0,9.0,30.0,14-35-14
+29.0,58.0,33.0,Black,Oil seeds,9.0,7.0,30.0,14-35-14
+34.0,65.0,53.0,Loamy,Sugarcane,12.0,14.0,12.0,17-17-17
+30.0,60.0,38.0,Sandy,Millets,10.0,0.0,14.0,20-20
+25.0,50.0,64.0,Red,Cotton,9.0,0.0,10.0,20-20
+32.0,62.0,34.0,Red,Tobacco,22.0,0.0,20.0,28-28
+34.0,65.0,31.0,Red,Tobacco,23.0,0.0,21.0,28-28
+35.0,67.0,42.0,Sandy,Barley,10.0,0.0,35.0,DAP
+29.0,58.0,34.0,Sandy,Millets,15.0,0.0,37.0,DAP
+32.0,62.0,30.0,Loamy,Sugarcane,38.0,0.0,0.0,Urea
+28.0,54.0,65.0,Black,Cotton,39.0,0.0,0.0,Urea
+27.0,53.0,34.0,Black,Oil seeds,42.0,0.0,0.0,Urea

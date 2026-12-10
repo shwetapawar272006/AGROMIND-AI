@@ -1,0 +1,4 @@
+ISRIC SoilGrids v2.0 Global Gridded Soil Information
+Source: https://soilgrids.org/
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+Note: Modelled spatial predictions (250m grid), not a replacement for laboratory soil testing.
