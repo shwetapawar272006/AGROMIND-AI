@@ -1,0 +1,3 @@
+Copernicus Sentinel-2 L2A via Element84 Earth Search STAC API
+Source: https://earth-search.aws.element84.com/v1
+License: Free, full and open Copernicus Sentinel Data Policy.

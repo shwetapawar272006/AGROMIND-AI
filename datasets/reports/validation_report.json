@@ -1,0 +1,204 @@
+{
+  "all_valid": true,
+  "datasets": [
+    {
+      "dataset_name": "Crop Recommendation Dataset (NPK & Climate)",
+      "path": "datasets\\raw\\crop_recommendation\\Crop_recommendation.csv",
+      "exists": true,
+      "checksum_match": true,
+      "columns": [
+        "N",
+        "P",
+        "K",
+        "temperature",
+        "humidity",
+        "ph",
+        "rainfall",
+        "label"
+      ],
+      "num_columns": 8,
+      "num_rows": 2200,
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "valid": true
+    },
+    {
+      "dataset_name": "Crop Water Availability & Season Dataset",
+      "path": "datasets\\raw\\crop_recommendation\\Crop_water_season.csv",
+      "exists": true,
+      "checksum_match": true,
+      "columns": [
+        "temperature",
+        "humidity",
+        "ph",
+        "water availability",
+        "season",
+        "label"
+      ],
+      "num_columns": 6,
+      "num_rows": 1400,
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "valid": true
+    },
+    {
+      "dataset_name": "India District-wise Crop Production Statistics",
+      "path": "datasets\\raw\\crop_production\\crop_production.csv",
+      "exists": true,
+      "checksum_match": true,
+      "columns": [
+        "State_Name",
+        "District_Name",
+        "Crop_Year",
+        "Season",
+        "Crop",
+        "Area",
+        "Production"
+      ],
+      "num_columns": 7,
+      "num_rows": 246091,
+      "missing_cells": 3730,
+      "duplicate_rows": 0,
+      "valid": true
+    },
+    {
+      "dataset_name": "Fertilizer Prediction Dataset",
+      "path": "datasets\\raw\\fertilizer\\Fertilizer_Prediction.csv",
+      "exists": true,
+      "checksum_match": true,
+      "columns": [
+        "Temparature",
+        "Humidity ",
+        "Moisture",
+        "Soil Type",
+        "Crop Type",
+        "Nitrogen",
+        "Potassium",
+        "Phosphorous",
+        "Fertilizer Name"
+      ],
+      "num_columns": 9,
+      "num_rows": 99,
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "valid": true
+    },
+    {
+      "dataset_name": "NASA POWER India Agroclimatology Daily (2023-2024)",
+      "path": "datasets\\raw\\weather\\nasa_power_india_districts.csv",
+      "exists": true,
+      "checksum_match": true,
+      "columns": [
+        "district",
+        "state",
+        "latitude",
+        "longitude",
+        "date",
+        "temp_c",
+        "temp_max_c",
+        "temp_min_c",
+        "humidity_pct",
+        "rainfall_mm",
+        "wind_ms",
+        "solar_mj_m2"
+      ],
+      "num_columns": 12,
+      "num_rows": 4386,
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "valid": true
+    },
+    {
+      "dataset_name": "Open-Meteo FAO-56 ET0 & Precipitation Archive (2024)",
+      "path": "datasets\\raw\\irrigation\\open_meteo_et0_soil_moisture.csv",
+      "exists": true,
+      "checksum_match": true,
+      "columns": [
+        "district",
+        "state",
+        "date",
+        "temp_mean_c",
+        "precipitation_mm",
+        "et0_fao_mm",
+        "wind_max_kmh"
+      ],
+      "num_columns": 7,
+      "num_rows": 2196,
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "valid": true
+    },
+    {
+      "dataset_name": "ISRIC SoilGrids v2.0 India District Reference",
+      "path": "datasets\\raw\\soil_health\\soilgrids_india_reference.json",
+      "exists": true,
+      "checksum_match": true,
+      "num_rows": 6,
+      "valid": true
+    },
+    {
+      "dataset_name": "Sentinel-2 L2A STAC Observation Catalog Sample",
+      "path": "datasets\\raw\\satellite\\sentinel2_stac_catalog_sample.json",
+      "exists": true,
+      "checksum_match": true,
+      "num_rows": 15,
+      "valid": true
+    },
+    {
+      "dataset_name": "AGMARKNET Indian Mandi Historical Wholesale Prices",
+      "path": "datasets\\raw\\market_prices\\agmarknet_india_historical_merged.csv",
+      "exists": true,
+      "checksum_match": true,
+      "columns": [
+        "Commodity_Group",
+        "State Name",
+        "District Name",
+        "Market Name",
+        "Variety",
+        "Group",
+        "Arrivals (Tonnes)",
+        "Min Price (Rs./Quintal)",
+        "Max Price (Rs./Quintal)",
+        "Modal Price (Rs./Quintal)",
+        "Price Date"
+      ],
+      "num_columns": 11,
+      "num_rows": 1409752,
+      "missing_cells": 0,
+      "duplicate_rows": 1199,
+      "valid": true
+    },
+    {
+      "dataset_name": "PlantDoc Field Leaf Disease Image Dataset",
+      "path": "datasets/raw/plant_disease/PlantDoc",
+      "exists": true,
+      "total_images": 522,
+      "corrupted_removed": 0,
+      "splits": {
+        "train": 431,
+        "test": 91
+      },
+      "valid": true
+    },
+    {
+      "dataset_name": "Agricultural Pest Classification Dataset (12 Pest Classes)",
+      "path": "datasets/raw/pest_detection/Pests_Classification",
+      "exists": true,
+      "total_images": 240,
+      "corrupted_removed": 0,
+      "splits": {
+        "train": 180,
+        "test": 60
+      },
+      "valid": true
+    },
+    {
+      "dataset_name": "ICAR Crop Calendar & Agmarknet MSP Crop Economics Reference",
+      "path": "datasets\\raw\\crop_calendar\\icar_india_crop_calendar.json",
+      "exists": true,
+      "checksum_match": true,
+      "num_rows": 27,
+      "valid": true
+    }
+  ]
+}

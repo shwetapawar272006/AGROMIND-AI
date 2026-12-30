@@ -1,0 +1,38 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large raw datasets & uploaded user files (reproducible via scripts/download_datasets.py)
+datasets/raw/**/
+!datasets/raw/*/.gitkeep
+backend/uploads/*
+backend/reports/*.pdf
+/backend/private_lab_reports/
+/backend/private_soil_qr/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+.pytest_cache/
+AgroMind-AI-Final.zip
+.run/
+
+# Local archives, generated data and build metadata
+*.zip
+datasets/processed/
+*.tsbuildinfo
+/deliverables/
+/AgroMind-AI-Advanced-Production/
+/AgroMind-AI-Complete-Folder/
+/.taskpilot-build/

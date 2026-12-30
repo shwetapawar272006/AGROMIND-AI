@@ -1,0 +1,9 @@
+{
+  "best_model": "NumpyRidgeRegressor",
+  "test_samples": 24331,
+  "uncertainty_p75_pct": 46.0,
+  "mae": 1.3516,
+  "rmse": 4.3375,
+  "r2": 0.8795,
+  "mape_pct": 47.26
+}

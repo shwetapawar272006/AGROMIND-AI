@@ -1,0 +1,2 @@
+Source: data.gov.in District-wise Season-wise Crop Production Statistics (mirror: Vishnukurra101/crop-production-india)
+License: Government Open Data License - India (GODL-India).

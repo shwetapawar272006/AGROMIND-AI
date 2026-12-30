@@ -1,0 +1,3 @@
+# Final ZIP Contents
+
+`AgroMind-AI-Final.zip` contains project source, scripts, docs, tests, environment template, and existing model artifacts/registry. It intentionally excludes generated user uploads/reports, databases, virtual environments, `node_modules`, build output, secrets and third-party dataset files. Dataset redistribution terms are not verified in this workspace; use the acquisition scripts and review each source licence before adding any dataset to a public distribution. Model artifacts are included per the project request, but review the underlying training data terms before public release.

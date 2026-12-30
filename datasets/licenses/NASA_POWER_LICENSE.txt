@@ -1,0 +1,3 @@
+NASA POWER Data (Prediction Of Worldwide Energy Resources)
+Source: https://power.larc.nasa.gov/
+Terms: NASA Open Data Policy — Free and open public access with attribution.

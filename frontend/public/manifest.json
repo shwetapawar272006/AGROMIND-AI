@@ -1,0 +1,16 @@
+{
+  "name": "AgroMind AI",
+  "short_name": "AgroMind",
+  "description": "From Soil to Sale — Intelligent Agriculture, Predictive Farming & Digital Marketplace",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F5",
+  "theme_color": "#14452F",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

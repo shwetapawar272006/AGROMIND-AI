@@ -1,0 +1,2 @@
+Source: Kaggle Crop Recommendation Dataset (mirror: Suryam-2023/Crop-and-Fertilizer-Recommendation-System & AnnSenina/python_hse_2024)
+License: CC0 / Public Domain Educational Dataset.
